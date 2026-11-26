@@ -30,8 +30,8 @@ function page() {
           className="h-10 w-10 rounded-full "
         />
               <div>
-                 <h3>{user.name}</h3>
-                <p>{user.email}</p>
+                 <h3>{user?.name}</h3>
+                <p>{user?.email}</p>
               </div>
              <div className="ml-auto">
                     <button onClick={handleSignout}
